@@ -5,14 +5,14 @@ const path = require('path');
 const fs = require('fs');
 
 // === Konfigurasi dari environment variables ===
-const TOKEN = process.env.TELEGRAM_TOKEN;
+const TOKEN = process.env.TELEGRAM_TOKENN;
 const ADMIN_CHAT_ID = process.env.ADMIN_CHAT_ID;
 const SHEET_ID = process.env.SHEET_ID;
 const GOOGLE_SERVICE_ACCOUNT_KEY = process.env.GOOGLE_SERVICE_ACCOUNT_KEY;
 
 // Validasi environment variables
 if (!TOKEN) {
-	console.error('ERROR: TELEGRAM_TOKEN tidak ditemukan di environment variables!');
+	console.error('ERROR: TELEGRAM_TOKENN tidak ditemukan di environment variables!');
 	process.exit(1);
 }
 
